@@ -69,13 +69,5 @@ L'application démarre par défaut sur `http://localhost:5173`.
 | PUT     | /api/products/:id  | Met à jour un produit      |
 | DELETE  | /api/products/:id  | Supprime un produit        |
 
-## Publication sur GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: gestion des produits (React, Node.js, MongoDB)"
-git branch -M main
-git remote add origin https://github.com/ahmedbengaied/product-management.git
-git push -u origin main
+in
 ```
